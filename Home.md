@@ -5,7 +5,8 @@ Welcome to the dune wiki!
 2. Install C/C++ and CMake Tools extensions in VSC.
 3. Run command CMake: Edit User-local CMake Kits in VSC
 4. Add an entry pointing to the tools in the following fashion:
-`
+
+```json
 {
     "name": "RPi",
     "compilers": {
@@ -14,7 +15,8 @@ Welcome to the dune wiki!
     },
     "keep": true
 }
-`
+```
+
 5. Open the DUNE root directory in VSC and open the CMakeLists file.
 6. Try building the project, should work... 
 
