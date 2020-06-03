@@ -32,6 +32,7 @@ Transfer the package to the RPi:
 `bin/dune -c configuration-file -p Simulation`
 
 Example:
+
 `bin/dune -c duck1 -p Simulation`
 
 ### Cross-compiling for RPi from command line
@@ -49,6 +50,7 @@ it should look something like:
 4. Go to the cross directory in a terminal window and run cmake with the instruction to use the RPi toolchain:
 
 `cmake -DCROSS=/home/parallels/ANKA/pi-tools/arm-bcm2708/arm-rpi-4.9.3-linux-gnueabihf/bin/arm-linux-gnueabihf ../dune/`
+
 5. Run `make -j8 & make package`
 
 ### Official DUNE Wiki
