@@ -24,3 +24,9 @@ and run the command **make package**. A tarball with a name like **dune-2020.01.
 Transfer the package to the RPi:
 `scp dune-2020.01.0-arm-32bit-linux-glibc-gcc4x.tar.bz2 pi@192.168.1.xxx:~/`
 
+### Running DUNE
+`bin/dune -c configuration-file -p Simulation`
+Example:
+`bin/dune -c duck1 -p Simulation`
+
+
