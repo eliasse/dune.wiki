@@ -21,6 +21,9 @@ Welcome to the dune wiki!
 6. Select the new kit 'RPi' from the bottom panel with the tools symbol.
 7. Try building the project, should work... 
 
+Look into IntelliSense for code completion:
+https://code.visualstudio.com/docs/cpp/configure-intellisense-crosscompilation
+
 ### Making a package and moving it to Raspberry Pi
 The build files should appear in dune/build. Go to the build directory in a terminal 
 and run the command **make package**. A tarball with a name like **dune-2020.01.0-arm-32bit-linux-glibc-gcc4x.tar.bz2** is made.
