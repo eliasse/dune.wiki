@@ -18,7 +18,8 @@ Welcome to the dune wiki!
 ```
 
 5. Open the DUNE root directory in VSC and open the CMakeLists file.
-6. Try building the project, should work... 
+6. Select the new kit 'RPi' from the bottom panel with the tools symbol.
+7. Try building the project, should work... 
 
 ### Making a package and moving it to Raspberry Pi
 The build files should appear in dune/build. Go to the build directory in a terminal 
