@@ -26,6 +26,7 @@ Transfer the package to the RPi:
 
 ### Running DUNE
 `bin/dune -c configuration-file -p Simulation`
+
 Example:
 `bin/dune -c duck1 -p Simulation`
 
