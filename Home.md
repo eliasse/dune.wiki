@@ -22,5 +22,5 @@ Welcome to the dune wiki!
 The build files should appear in dune/build. Go to the build directory in a terminal 
 and run the command **make package**. A tarball with a name like **dune-2020.01.0-arm-32bit-linux-glibc-gcc4x.tar.bz2** is made.
 Transfer the package to the RPi:
-`scp dune-2020.01.0-arm-32bit-linux-glibc-gcc4x.tar.bz2 pi@192.168.1.229:~/`
+`scp dune-2020.01.0-arm-32bit-linux-glibc-gcc4x.tar.bz2 pi@192.168.1.xxx:~/`
 
