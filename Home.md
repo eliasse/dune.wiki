@@ -25,6 +25,7 @@ Welcome to the dune wiki!
 The build files should appear in dune/build. Go to the build directory in a terminal 
 and run the command **make package**. A tarball with a name like **dune-2020.01.0-arm-32bit-linux-glibc-gcc4x.tar.bz2** is made.
 Transfer the package to the RPi:
+
 `scp dune-2020.01.0-arm-32bit-linux-glibc-gcc4x.tar.bz2 pi@192.168.1.xxx:~/`
 
 ### Running DUNE
@@ -36,8 +37,8 @@ Example:
 ### Cross-compiling for RPi from command line
 1. Get toolchain for Raspberry Pi: https://github.com/raspberrypi/tools. I rename the tools to "pi-tools".
 2. Create a directory for the build files next to the DUNE folder
-- dune/
-- cross/
+dune/
+cross/
 3. Open the file **dune/cmake/Toolchain.cmake** and edit the toolchain version numbers on line 56&57 to
 match the tools in **pi-tools/arm-bcm2708/arm-rpi-[version]-linux-gnueabihf/bin** that you're going to use,
 it should look something like:
@@ -46,6 +47,7 @@ it should look something like:
     set(CMAKE_CXX_COMPILER "${CROSS}-g++")
 `
 4. Go to the cross directory in a terminal window and run cmake with the instruction to use the RPi toolchain:
+
 `cmake -DCROSS=/home/parallels/ANKA/pi-tools/arm-bcm2708/arm-rpi-4.9.3-linux-gnueabihf/bin/arm-linux-gnueabihf ../dune/`
 5. Run `make -j8 & make package`
 
