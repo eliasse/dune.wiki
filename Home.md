@@ -30,4 +30,7 @@ Transfer the package to the RPi:
 Example:
 `bin/dune -c duck1 -p Simulation`
 
+### Official DUNE Wiki
+https://github.com/LSTS/dune/wiki
+
 
