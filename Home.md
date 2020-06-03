@@ -55,6 +55,11 @@ it should look something like:
 
 5. Run `make -j8 && make package`
 
+### Native build with CLion
+CLion is a nice IDE. Install CLion and create a project from VCS and use the GitHub address for this repository.
+It'll download the repository and you can run build without any further configuring. However, to cross-compile
+it's easiest to use the command line as explained above. 
+
 ### Official DUNE Wiki
 https://github.com/LSTS/dune/wiki
 
